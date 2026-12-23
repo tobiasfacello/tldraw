@@ -139,7 +139,10 @@
 		"canvas": "npm:empty-npm-package@1.0.0",
 		"@microsoft/tsdoc@npm:~0.15.1": "patch:@microsoft/tsdoc@npm%3A0.15.1#~/.yarn/patches/@microsoft-tsdoc-npm-0.15.1-e24295d9bd.patch",
 		"@microsoft/tsdoc@npm:0.15.1": "patch:@microsoft/tsdoc@npm%3A0.15.1#~/.yarn/patches/@microsoft-tsdoc-npm-0.15.1-e24295d9bd.patch",
-		"@types/node": "^22.15.31"
+		"@types/node": "^22.15.31",
+		"hono": "^4.13.28",
+		"next": "^15.5.31",
+		"vite": "^7.3.8"
 	},
 	"dependencies": {
 		"@sentry/cli": "^2.41.1",
